@@ -1,0 +1,5 @@
+experiment,profile,context_per_worker,passes,primary_correct,primary_total,mean_primary_seconds,history_correct,history_total
+paired,optimized-fp8-high,525088,1,40,44,81.22,,
+paired,nvidia-nvfp4-high,525088,1,42,44,73.47,,
+reasoning,nvidia-nvfp4-high,466432,2,80,88,74.92,7,8
+reasoning,nvidia-nvfp4-low,466432,2,83,88,44.77,2,8

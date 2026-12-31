@@ -1,0 +1,15 @@
+test,model,decoder,workload,clients,generated_tokens,seconds,aggregate_tokens_per_second,first_token_ms
+decoder,Qwen4-35B-A3B-FP8,none,Prose,1,120,1.13548,105.68,235
+decoder,Qwen4-35B-A3B-FP8,none,Prose,4,480,1.642886,292.17,459
+decoder,Qwen4-35B-A3B-FP8,MTP,Prose,1,120,0.734008,163.49,103
+decoder,Qwen4-35B-A3B-FP8,MTP,Prose,4,480,1.438231,333.74,540
+decoder,Qwen4-35B-A3B-FP8,DFlash2,Prose,1,120,0.761356,157.61,94
+decoder,Qwen4-35B-A3B-FP8,DFlash2,Prose,4,480,1.100313,436.24,211
+single_request,Qwen4-35B-A3B-FP8,DFlash2,Coding,1,120,0.533618,224.88,89
+single_request,Qwen4-35B-A3B-FP8,DFlash2,Reasoning,1,266,0.910543,292.13,134
+concurrency,Qwen4-35B-A3B-FP8,DFlash2,Prose,1,120,0.865265,138.69,134
+concurrency,Qwen4-35B-A3B-FP8,DFlash2,Prose,2,240,1.034258,232.05,219
+concurrency,Qwen4-35B-A3B-FP8,DFlash2,Prose,4,480,1.218447,393.94,266
+concurrency,Qwen4-35B-A3B-FP8,DFlash2,Prose,8,960,1.579241,607.89,333
+concurrency,Qwen4-35B-A3B-FP8,DFlash2,Prose,16,1920,3.119625,615.46,1117
+concurrency,Qwen4-35B-A3B-FP8,DFlash2,Prose,32,3840,6.01419,638.49,2532
